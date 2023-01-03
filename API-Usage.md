@@ -1,1 +1,3 @@
-API Usage
+### Static Linking
+
+### Dynamic Libraries
