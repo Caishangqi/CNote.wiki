@@ -1,3 +1,3 @@
-### Static Linking
+# Static Linking
 
-### Dynamic Libraries
+# Dynamic Libraries
